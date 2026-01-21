@@ -1,0 +1,6 @@
+Obrazy geometryczne / syntetyczne: geo_syn_{x}.jpg
+Obrazy z gęstym rozmieszczeniem szczegółów: dense_{x}.jpg
+Obrazy naturalne o wysokim kontraście: high_contrast_{x}.jpg
+Obrazy o niskim kontraście: low_contrast_{x}.jpg
+Obrazy zaszumione: noise_{x}.jpg
+Obrazy tekstowe: text_{x}.jpg
